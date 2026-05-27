@@ -1,0 +1,21 @@
+<%- include('partials/header') %>
+<div class="w-full h-screen bg-zinc-800 flex justify-center items-center">
+    <div class="w-full p-20">
+        <h1 class="text-4xl mb-10 text-white font-bold" >Create Product</h1>
+        <form action="/addproduct" method="post" enctype="multipart/form-data">
+            <input class="text-black" type="text" name="name" placeholder="Product Name">
+            <input class="text-black" type="text" name="price" placeholder="Product Price">
+            <input class="text-black" type="text" name="discount" placeholder="Product Discount">
+            <input class="text-black" type="text" name="bgcolor" placeholder="Product Background Color">
+            <input class="text-black" type="text" name="panelcolor" placeholder="Product Panel Color">
+            <input class="text-black" type="text" name="textcolor" placeholder="Product Text Color">
+            <input class="text-black" type="file" name="image" placeholder="Product Image">
+            <button class="bg-blue-500 text-white px-4 py-2 rounded-md" type="submit">Add Product</button>
+        </form>
+    </div>
+</div>
+
+
+
+
+<%- include('partials/footer') %>

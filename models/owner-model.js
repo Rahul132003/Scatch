@@ -2,7 +2,7 @@ const mongoose = require("mongoose");
 
 const ownerSchema = mongoose.Schema({
     fullname: {
-        type: string,
+        type: String,
         minlength: 2,
         trim: true,
     },
@@ -11,7 +11,7 @@ const ownerSchema = mongoose.Schema({
     password: String,
     products: {
         type: Array,
-        defaults: [],
+        default: [],
     },
     pictures: String,
     gstin: String,

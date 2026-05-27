@@ -9,9 +9,14 @@ const userSchema = mongoose.Schema({
     },
     email: String,
     password: String,
-    cart: Array,
-    isadmin: Boolean,
-    orders: Array,
+    cart: [{
+        type: mongoose.Schema.Types.ObjectId,
+        ref: "product",
+    }],
+    orders:{
+        type: Array,
+        default: [],
+    },
     contact: Number,
     picture: String,
 });
